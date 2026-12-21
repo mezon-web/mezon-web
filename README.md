@@ -1,6 +1,6 @@
 ![Mezon-R 総合カタログ | Games & Windows Apps](images/Mezon-R.jpg)
 
-個人で制作した **ゲーム6本** と **Windowsアプリ11本** を公開しています。作品名や画像から、使い方とダウンロード先を確認できます。
+個人で制作した **ゲーム6本** と **Windowsアプリ12本** を公開しています。作品名や画像から、使い方とダウンロード先を確認できます。
 
 <a name="catalog"></a>[ゲーム](#games)　｜　[文書・画像](#docs)　｜　[ファイル管理](#files)　｜　[システム管理](#system)　｜　[デスクトップ](#desktop)
 
@@ -125,6 +125,11 @@ CPU・GPUの負荷やメモリ使用量を、画面の隅に小さく表示し�
 <td width="32%" align="center"><a href="https://github.com/mezon-web/ProxyIndicatorR-Releases#readme"><img src="images/ProxyIndicatorR.png" width="250" alt="Windowsの通知領域で緑のPXアイコンに「手動プロキシ ON」と表示される例（再現図）"></a></td>
 <td width="68%"><strong><a href="https://github.com/mezon-web/ProxyIndicatorR-Releases#readme">ProxyIndicatorR</a></strong><br>
 通知領域のアイコンから、Windowsの手動プロキシをオン・オフできます。</td>
+</tr>
+<tr>
+<td width="32%" align="center"><a href="https://github.com/mezon-web/MousePulseR-Releases#readme"><img src="images/MousePulseR.png" width="250" alt="MousePulseR でタイマーの時間を選ぶ画面"></a></td>
+<td width="68%"><strong><a href="https://github.com/mezon-web/MousePulseR-Releases#readme">MousePulseR</a></strong><br>
+タイマーの実行中に60秒以上操作がないと、マウスポインターを1ピクセル動かして元に戻します。</td>
 </tr>
 </table>
 
