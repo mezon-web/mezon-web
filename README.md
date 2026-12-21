@@ -51,18 +51,18 @@
 
 <table>
 <tr>
-<td width="21%" align="center"><a href="https://github.com/mezon-web/HyperDiff-Releases#readme"><img src="images/HyperDiff.png" width="165" alt="HyperDiff の画面"></a></td>
-<td width="79%"><strong><a href="https://github.com/mezon-web/HyperDiff-Releases#readme">HyperDiff</a></strong><br>
+<td width="32%" align="center"><a href="https://github.com/mezon-web/HyperDiff-Releases#readme"><img src="images/HyperDiff.png" width="250" alt="HyperDiff の画面"></a></td>
+<td width="68%"><strong><a href="https://github.com/mezon-web/HyperDiff-Releases#readme">HyperDiff</a></strong><br>
 PDF・Word・Excelの新旧ファイルを並べて、変更箇所を確認できます。<br>別配布の <a href="https://github.com/mezon-web/HyperDiff-Releases/blob/main/PDF2EXCEL.md">Pdf2Excel</a> で、画像付きJSONをExcelに変換できます。</td>
 </tr>
 <tr>
-<td width="21%" align="center"><a href="https://github.com/mezon-web/LightViewR-Releases#readme"><img src="images/LightViewR.png" width="165" alt="LightViewR の画面"></a></td>
-<td width="79%"><strong><a href="https://github.com/mezon-web/LightViewR-Releases#readme">LightViewR</a></strong><br>
+<td width="32%" align="center"><a href="https://github.com/mezon-web/LightViewR-Releases#readme"><img src="images/LightViewR.png" width="250" alt="LightViewR の画面"></a></td>
+<td width="68%"><strong><a href="https://github.com/mezon-web/LightViewR-Releases#readme">LightViewR</a></strong><br>
 PDF、Markdown、テキスト、CSVなどを開き、文書内を検索できます。</td>
 </tr>
 <tr>
-<td width="21%" align="center"><a href="https://github.com/mezon-web/PixViewerR-Releases#readme"><img src="images/PixViewerR.png" width="165" alt="PixViewerR の画面"></a></td>
-<td width="79%"><strong><a href="https://github.com/mezon-web/PixViewerR-Releases#readme">PixViewerR</a></strong><br>
+<td width="32%" align="center"><a href="https://github.com/mezon-web/PixViewerR-Releases#readme"><img src="images/PixViewerR.png" width="250" alt="PixViewerR の画面"></a></td>
+<td width="68%"><strong><a href="https://github.com/mezon-web/PixViewerR-Releases#readme">PixViewerR</a></strong><br>
 画像をサムネイルで探し、漫画の書庫を見開きで読めます。</td>
 </tr>
 </table>
@@ -73,13 +73,13 @@ PDF、Markdown、テキスト、CSVなどを開き、文書内を検索できま
 
 <table>
 <tr>
-<td width="21%" align="center"><a href="https://github.com/mezon-web/FileBrowserR-Releases#readme"><img src="images/FileBrowserR.png" width="165" alt="FileBrowserR の画面"></a></td>
-<td width="79%"><strong><a href="https://github.com/mezon-web/FileBrowserR-Releases#readme">FileBrowserR</a></strong> <code>プレビュー版</code><br>
+<td width="32%" align="center"><a href="https://github.com/mezon-web/FileBrowserR-Releases#readme"><img src="images/FileBrowserR.png" width="250" alt="FileBrowserR の画面"></a></td>
+<td width="68%"><strong><a href="https://github.com/mezon-web/FileBrowserR-Releases#readme">FileBrowserR</a></strong> <code>プレビュー版</code><br>
 左右にフォルダーを並べてファイルを整理し、内容を比較できます。</td>
 </tr>
 <tr>
-<td width="21%" align="center"><a href="https://github.com/mezon-web/DiskUsageMapR-Releases#readme"><img src="images/DiskUsageMapR.png" width="165" alt="DiskUsageMapR の画面"></a></td>
-<td width="79%"><strong><a href="https://github.com/mezon-web/DiskUsageMapR-Releases#readme">DiskUsageMapR</a></strong><br>
+<td width="32%" align="center"><a href="https://github.com/mezon-web/DiskUsageMapR-Releases#readme"><img src="images/DiskUsageMapR.png" width="250" alt="DiskUsageMapR の画面"></a></td>
+<td width="68%"><strong><a href="https://github.com/mezon-web/DiskUsageMapR-Releases#readme">DiskUsageMapR</a></strong><br>
 容量を多く使っているフォルダーを3種類のマップで探せます。</td>
 </tr>
 </table>
@@ -90,18 +90,18 @@ PDF、Markdown、テキスト、CSVなどを開き、文書内を検索できま
 
 <table>
 <tr>
-<td width="21%" align="center"><a href="https://github.com/mezon-web/SysMonitorR-Releases#readme"><img src="images/SysMonitorR.png" width="165" alt="SysMonitorR の画面"></a></td>
-<td width="79%"><strong><a href="https://github.com/mezon-web/SysMonitorR-Releases#readme">SysMonitorR</a></strong><br>
+<td width="32%" align="center"><a href="https://github.com/mezon-web/SysMonitorR-Releases#readme"><img src="images/SysMonitorR.png" width="250" alt="SysMonitorR の画面"></a></td>
+<td width="68%"><strong><a href="https://github.com/mezon-web/SysMonitorR-Releases#readme">SysMonitorR</a></strong><br>
 CPU・GPUの負荷やメモリ使用量を、画面の隅に小さく表示します。</td>
 </tr>
 <tr>
-<td width="21%" align="center"><a href="https://github.com/mezon-web/MemoryHeatmapR-Releases#readme"><img src="images/MemoryHeatmapR.png" width="165" alt="MemoryHeatmapR の画面"></a></td>
-<td width="79%"><strong><a href="https://github.com/mezon-web/MemoryHeatmapR-Releases#readme">MemoryHeatmapR</a></strong><br>
+<td width="32%" align="center"><a href="https://github.com/mezon-web/MemoryHeatmapR-Releases#readme"><img src="images/MemoryHeatmapR.png" width="250" alt="MemoryHeatmapR の画面"></a></td>
+<td width="68%"><strong><a href="https://github.com/mezon-web/MemoryHeatmapR-Releases#readme">MemoryHeatmapR</a></strong><br>
 どのアプリがメモリを使い、どれだけ増減したかを面積と色で示します。</td>
 </tr>
 <tr>
-<td width="21%" align="center"><a href="https://github.com/mezon-web/MemCleanM-Releases#readme"><img src="images/MemCleanM.png" width="165" alt="MemCleanM の画面"></a></td>
-<td width="79%"><strong><a href="https://github.com/mezon-web/MemCleanM-Releases#readme">MemCleanM</a></strong> <code>プレビュー版</code><br>
+<td width="32%" align="center"><a href="https://github.com/mezon-web/MemCleanM-Releases#readme"><img src="images/MemCleanM.png" width="250" alt="MemCleanM の画面"></a></td>
+<td width="68%"><strong><a href="https://github.com/mezon-web/MemCleanM-Releases#readme">MemCleanM</a></strong> <code>プレビュー版</code><br>
 作業中のアプリを保護し、ほかのアプリのRAM常駐量を一時的に減らします。</td>
 </tr>
 </table>
@@ -112,18 +112,18 @@ CPU・GPUの負荷やメモリ使用量を、画面の隅に小さく表示し�
 
 <table>
 <tr>
-<td width="21%" align="center"><a href="https://github.com/mezon-web/DesktopWatchR-Releases#readme"><img src="images/DesktopWatchR.png" width="165" alt="DesktopWatchR の画面"></a></td>
-<td width="79%"><strong><a href="https://github.com/mezon-web/DesktopWatchR-Releases#readme">DesktopWatchR</a></strong><br>
+<td width="32%" align="center"><a href="https://github.com/mezon-web/DesktopWatchR-Releases#readme"><img src="images/DesktopWatchR.png" width="250" alt="DesktopWatchR の画面"></a></td>
+<td width="68%"><strong><a href="https://github.com/mezon-web/DesktopWatchR-Releases#readme">DesktopWatchR</a></strong><br>
 20テーマ・全300台から、お気に入りの3D時計を選んで飾れます。</td>
 </tr>
 <tr>
-<td width="21%" align="center"><a href="https://github.com/mezon-web/SoundMixerR-Releases#readme"><img src="images/SoundMixerR.png" width="165" alt="SoundMixerR の画面"></a></td>
-<td width="79%"><strong><a href="https://github.com/mezon-web/SoundMixerR-Releases#readme">SoundMixerR</a></strong><br>
+<td width="32%" align="center"><a href="https://github.com/mezon-web/SoundMixerR-Releases#readme"><img src="images/SoundMixerR.png" width="250" alt="SoundMixerR の画面"></a></td>
+<td width="68%"><strong><a href="https://github.com/mezon-web/SoundMixerR-Releases#readme">SoundMixerR</a></strong><br>
 アプリごとの音量やミュートを調整し、音声の出力先と入力先を切り替えます。</td>
 </tr>
 <tr>
-<td width="21%" align="center"><a href="https://github.com/mezon-web/ProxyIndicatorR-Releases#readme"><img src="images/ProxyIndicatorR.png" width="165" alt="ProxyIndicatorR の画面"></a></td>
-<td width="79%"><strong><a href="https://github.com/mezon-web/ProxyIndicatorR-Releases#readme">ProxyIndicatorR</a></strong><br>
+<td width="32%" align="center"><a href="https://github.com/mezon-web/ProxyIndicatorR-Releases#readme"><img src="images/ProxyIndicatorR.png" width="250" alt="ProxyIndicatorR の画面"></a></td>
+<td width="68%"><strong><a href="https://github.com/mezon-web/ProxyIndicatorR-Releases#readme">ProxyIndicatorR</a></strong><br>
 通知領域のアイコンから、Windowsの手動プロキシをオン・オフできます。</td>
 </tr>
 </table>
