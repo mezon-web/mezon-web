@@ -28,14 +28,14 @@
 <td width="50%" valign="top">
 <a href="https://github.com/mezon-web/LineDriveR-Releases#readme"><img src="images/LineDriveR.jpg" width="460" alt="光の線で描かれた夜の都市高速と運転席"></a><br>
 <strong><a href="https://github.com/mezon-web/LineDriveR-Releases#readme">LineDriveR</a></strong><br>
-制限時間もゴールもないドライブゲーム。都市高速の分岐では、左車線を走ると湾岸線に、右車線を走ると峠道に進める。
+車も街も道路も光の線で描かれた、独特のグラフィックが特徴のドライブゲーム。7種類の車と全10コースを収録。
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/mezon-web/JerseyGirlCity-Releases#readme"><img src="images/JerseyGirlCity.jpg" width="460" alt="商店街で拳を突き出す青いジャージの主人公"></a><br>
 <strong><a href="https://github.com/mezon-web/JerseyGirlCity-Releases#readme">ジャージガールシティ</a></strong> <code>PCブラウザ</code><br>
-マウスひとつで戦うベルトスクロールアクション。左クリックを連打するとワンツーから前蹴りにつながり、長押しで溜めパンチが出せる。
+青いジャージを着た少女が、商店街や埠頭、遊園地などを舞台に、23人の個性的なライバルと戦うベルトスクロールアクション。
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/mezon-web/RamenM-Releases#readme"><img src="images/RamenM.jpg" width="460" alt="具材を盛り付けたラーメン"></a><br>
