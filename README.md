@@ -11,36 +11,36 @@
 <td width="50%" valign="top">
 <a href="https://github.com/mezon-web/HeavyFrameR-Releases#readme"><img src="images/HeavyFrameR.jpg" width="460" alt="工業地帯で2機の拳がぶつかる場面"></a><br>
 <strong><a href="https://github.com/mezon-web/HeavyFrameR-Releases#readme">Heavy Frame R</a></strong><br>
-拳や双環を操り、間合いの違う全10機で戦う。
+1対1のメカ格闘ゲーム。四本の腕で相手を投げたり、ワイヤーで引き寄せたりと、機体ごとに戦い方が変わる。
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/mezon-web/WRCX-Releases#readme"><img src="images/WRCX.jpg" width="460" alt="林道を砂煙とともに走る27号車"></a><br>
 <strong><a href="https://github.com/mezon-web/WRCX-Releases#readme">Wild Rally R</a></strong><br>
-日本語ナビを頼りに森を駆け、雪山でタイムを競う。
+日本語の音声ナビが、まだ見えないカーブの向きやきつさを教えてくれるラリーゲーム。4台で順位を競うラリークロスも収録。
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/mezon-web/GarageWildHeart-Releases#readme"><img src="images/GarageWildHeart.jpg" width="460" alt="整備工場で4人が点火プラグを調べる場面"></a><br>
 <strong><a href="https://github.com/mezon-web/GarageWildHeart-Releases#readme">ガレージ・ワイルドハート</a></strong><br>
-お客さんとの会話と検査結果から、車の不調を解き明かす。
+車の故障診断ツールを使い、車の不調を解き明かすビジュアルノベル。
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/mezon-web/LineDriveR-Releases#readme"><img src="images/LineDriveR.jpg" width="460" alt="光の線で描かれた夜の都市高速と運転席"></a><br>
 <strong><a href="https://github.com/mezon-web/LineDriveR-Releases#readme">LineDriveR</a></strong><br>
-雨の峠から夜の高速へ。行き先は分岐のたびに決められる。
+制限時間もゴールもないドライブゲーム。都市高速の分岐では、左車線を走ると湾岸線に、右車線を走ると峠道に進める。
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/mezon-web/JerseyGirlCity-Releases#readme"><img src="images/JerseyGirlCity.jpg" width="460" alt="商店街で拳を突き出す青いジャージの主人公"></a><br>
 <strong><a href="https://github.com/mezon-web/JerseyGirlCity-Releases#readme">ジャージガールシティ</a></strong> <code>PCブラウザ</code><br>
-マウスひとつで商店街から遊園地まで全8面を駆け抜ける。
+マウスひとつで戦うベルトスクロールアクション。左クリックを連打するとワンツーから前蹴りにつながり、長押しで溜めパンチが出せる。
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/mezon-web/RamenM-Releases#readme"><img src="images/RamenM.jpg" width="460" alt="具材を盛り付けたラーメン"></a><br>
 <strong><a href="https://github.com/mezon-web/RamenM-Releases#readme">ラーメンスタジオ</a></strong> <code>プレビュー版</code><br>
-麺もスープも具材も自由に盛り付け。ローカルAIが一杯を講評する。
+麺やスープ、具材を選んでラーメンを作るゲーム。同じ一杯を好みの違うAI評論家に採点してもらい、評価を比べられる。
 </td>
 </tr>
 </table>
@@ -122,7 +122,7 @@ CPU・GPUの負荷やメモリ使用量を、画面の隅に小さく表示し�
 アプリごとの音量やミュートを調整し、音声の出力先と入力先を切り替えます。</td>
 </tr>
 <tr>
-<td width="32%" align="center"><a href="https://github.com/mezon-web/ProxyIndicatorR-Releases#readme"><img src="images/ProxyIndicatorR.png" width="250" alt="ProxyIndicatorR の画面"></a></td>
+<td width="32%" align="center"><a href="https://github.com/mezon-web/ProxyIndicatorR-Releases#readme"><img src="images/ProxyIndicatorR.png" width="250" alt="Windowsの通知領域で緑のPXアイコンに「手動プロキシ ON」と表示される例（再現図）"></a></td>
 <td width="68%"><strong><a href="https://github.com/mezon-web/ProxyIndicatorR-Releases#readme">ProxyIndicatorR</a></strong><br>
 通知領域のアイコンから、Windowsの手動プロキシをオン・オフできます。</td>
 </tr>
