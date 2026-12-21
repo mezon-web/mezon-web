@@ -16,7 +16,7 @@
 <td width="50%" valign="top">
 <a href="https://github.com/mezon-web/WRCX-Releases#readme"><img src="images/WRCX.jpg" width="460" alt="林道を砂煙とともに走る27号車"></a><br>
 <strong><a href="https://github.com/mezon-web/WRCX-Releases#readme">Wild Rally R</a></strong><br>
-日本語の音声ナビが、まだ見えないカーブの向きやきつさを教えてくれるラリーゲーム。4台で順位を競うラリークロスも収録。
+四輪駆動のラリーカーで林道や雪の峠を走り、自己ベストを狙うラリーゲーム。日本語のコ・ドライバー音声に対応し、4台で競うラリークロスも収録。
 </td>
 </tr>
 <tr>
