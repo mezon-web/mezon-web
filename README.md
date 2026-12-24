@@ -2,6 +2,8 @@
 
 個人で制作した **ゲーム6本** と **Windowsアプリ12本** を公開しています。作品名や画像から、使い方とダウンロード先を確認できます。
 
+**[👏 Web拍手を送る](https://script.google.com/macros/s/AKfycbwu87NOfI1D063CgzvcfWmPQ9T2pOKdOXh_JVX5nop_zGRQxTA-IVnkT5i3uCxl1rCQSg/exec)**
+
 <a name="catalog"></a>[ゲーム](#games)　｜　[文書・画像](#docs)　｜　[ファイル管理](#files)　｜　[システム管理](#system)　｜　[デスクトップ](#desktop)
 
 ## <a name="games"></a>ゲーム
