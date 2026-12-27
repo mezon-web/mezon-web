@@ -1,6 +1,6 @@
 ![Mezon-R 総合カタログ | Games & Windows Apps](images/Mezon-R.jpg)
 
-個人で制作した **ゲーム6本** と **Windowsアプリ12本** を公開しています。作品名や画像から、使い方とダウンロード先を確認できます。
+個人で制作した **ゲーム6本** と **Windowsアプリ13本** を公開しています。作品名や画像から、使い方とダウンロード先を確認できます。
 
 **[👏 Web拍手を送る](https://script.google.com/macros/s/AKfycbwu87NOfI1D063CgzvcfWmPQ9T2pOKdOXh_JVX5nop_zGRQxTA-IVnkT5i3uCxl1rCQSg/exec)**
 
@@ -113,6 +113,11 @@ CPU・GPUの負荷やメモリ使用量を、画面の隅に小さく表示し�
 ## <a name="desktop"></a>デスクトップ
 
 <table>
+<tr>
+<td width="32%" align="center"><a href="https://github.com/mezon-web/GlassBreakerR-Releases#readme"><img src="images/GlassBreakerR.gif" width="250" alt="GlassBreakerR で画面を割り、ヒビを残したままメモを入力してウィンドウを動かすデモ"></a></td>
+<td width="68%"><strong><a href="https://github.com/mezon-web/GlassBreakerR-Releases#readme">GlassBreakerR</a></strong><br>
+クリックで画面をバリバリに割れます。作業モードに切り替えれば、ヒビや穴を残したまま文字を入力したり、ウィンドウを動かしたりできます。</td>
+</tr>
 <tr>
 <td width="32%" align="center"><a href="https://github.com/mezon-web/DesktopWatchR-Releases#readme"><img src="images/DesktopWatchR.png" width="250" alt="DesktopWatchR の画面"></a></td>
 <td width="68%"><strong><a href="https://github.com/mezon-web/DesktopWatchR-Releases#readme">DesktopWatchR</a></strong><br>
