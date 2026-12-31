@@ -60,7 +60,7 @@
 <tr>
 <td width="32%" align="center"><a href="https://github.com/mezon-web/LightViewR-Releases#readme"><img src="images/LightViewR.png" width="250" alt="LightViewR の画面"></a></td>
 <td width="68%"><strong><a href="https://github.com/mezon-web/LightViewR-Releases#readme">LightViewR</a></strong><br>
-PDF、Markdown、テキスト、CSVなどを高速に開ける軽量ビューアーです。文書内を検索できます。</td>
+PDF、Markdown、テキスト、CSVなどを高速に開ける軽量ビューアーです。</td>
 </tr>
 <tr>
 <td width="32%" align="center"><a href="https://github.com/mezon-web/PixViewerR-Releases#readme"><img src="images/PixViewerR.png" width="250" alt="PixViewerR の画面"></a></td>
