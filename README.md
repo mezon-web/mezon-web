@@ -25,19 +25,19 @@
 <td width="50%" valign="top">
 <a href="https://github.com/mezon-web/GarageWildHeart-Releases#readme"><img src="images/GarageWildHeart.jpg" width="460" alt="整備工場で4人が点火プラグを調べる場面"></a><br>
 <strong><a href="https://github.com/mezon-web/GarageWildHeart-Releases#readme">ガレージ・ワイルドハート</a></strong><br>
-車の故障診断ツールを使い、車の不調を解き明かすビジュアルノベル。
+整備工場の新人になり、お客さんの話や診断機のデータを手がかりに、先輩たちと車の故障原因を探るビジュアルノベル。
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/mezon-web/LineDriveR-Releases#readme"><img src="images/LineDriveR.jpg" width="460" alt="光の線で描かれた夜の都市高速と運転席"></a><br>
 <strong><a href="https://github.com/mezon-web/LineDriveR-Releases#readme">LineDriveR</a></strong><br>
-車も街も道路も光の線で描かれた、独特のグラフィックが特徴のドライブゲーム。7種類の車と全10コースを収録。
+車も街も道路も光の線で描いたドライブゲーム。制限時間もゴールもなく、好きな車で自由に走れる。全7車種・10コース。
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/mezon-web/JerseyGirlCity-Releases#readme"><img src="images/JerseyGirlCity.jpg" width="460" alt="商店街で拳を突き出す青いジャージの主人公"></a><br>
 <strong><a href="https://github.com/mezon-web/JerseyGirlCity-Releases#readme">ジャージガールシティ</a></strong> <code>PCブラウザ</code><br>
-青いジャージを着た少女が、商店街や埠頭、遊園地などを舞台に、23人の個性的なライバルと戦うベルトスクロールアクション。
+青いジャージの少女が商店街や遊園地を舞台に23人のライバルと戦う、マウスひとつで遊べるベルトスクロールアクション。
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/mezon-web/RamenM-Releases#readme"><img src="images/RamenM.jpg" width="460" alt="具材を盛り付けたラーメン"></a><br>
@@ -55,7 +55,7 @@
 <tr>
 <td width="32%" align="center"><a href="https://github.com/mezon-web/HyperDiffR-Releases#readme"><img src="images/HyperDiffR.png" width="250" alt="HyperDiffR の画面"></a></td>
 <td width="68%"><strong><a href="https://github.com/mezon-web/HyperDiffR-Releases#readme">HyperDiffR</a></strong><br>
-新旧のPDF・Excel・Wordファイルを左右に並べて、本文や表の変更箇所を確認できます。スキャンしたPDFでも比較可能です。</td>
+新旧のPDFをそのまま開いて、本文や表の変更箇所を左右で見比べられます。スキャンしたPDFやExcel・Wordのファイルも比較できます。</td>
 </tr>
 <tr>
 <td width="32%" align="center"><a href="https://github.com/mezon-web/LightViewR-Releases#readme"><img src="images/LightViewR.png" width="250" alt="LightViewR の画面"></a></td>
@@ -65,7 +65,7 @@ PDF、Markdown、テキスト、CSVなどを高速に開ける軽量ビューア
 <tr>
 <td width="32%" align="center"><a href="https://github.com/mezon-web/PixViewerR-Releases#readme"><img src="images/PixViewerR.png" width="250" alt="PixViewerR の画面"></a></td>
 <td width="68%"><strong><a href="https://github.com/mezon-web/PixViewerR-Releases#readme">PixViewerR</a></strong><br>
-画像の閲覧・検索・整理をひとつの画面で行える、ファイラー機能付きの画像ビューアです。ZIPやCBZなどの書庫内の画像も高速に読み込みます。</td>
+画像の閲覧・ファイル名検索・整理をひとつの画面で行える、ファイラー機能付きの画像ビューアです。ZIPやCBZなどの書庫内の画像も高速に読み込みます。</td>
 </tr>
 <tr>
 <td width="32%" align="center"><a href="https://github.com/mezon-web/DoclingM-PDFDiff-Classic-Releases#readme"><img src="images/DoclingM-PDFDiff-Classic.png" width="250" alt="PDFDiff Classic の画面"></a></td>
@@ -87,7 +87,7 @@ DoclingMで新旧のPDFを変換すると、PDFDiff Classicで本文・表・画
 <tr>
 <td width="32%" align="center"><a href="https://github.com/mezon-web/FileBrowserR-Releases#readme"><img src="images/FileBrowserR.png" width="250" alt="FileBrowserR の画面"></a></td>
 <td width="68%"><strong><a href="https://github.com/mezon-web/FileBrowserR-Releases#readme">FileBrowserR</a></strong> <code>プレビュー版</code><br>
-左右にフォルダーを並べてファイルを整理し、内容を比較できます。</td>
+左右にフォルダーを並べてファイルを整理できるタブ型ファイラーです。片方にしかないファイルや、同じ名前で中身が違うファイルを探せます。</td>
 </tr>
 </table>
 
@@ -104,12 +104,12 @@ CPU・GPUの負荷やメモリ使用量を、画面の隅に小さく表示し�
 <tr>
 <td width="32%" align="center"><a href="https://github.com/mezon-web/MemoryHeatmapR-Releases#readme"><img src="images/MemoryHeatmapR.png" width="250" alt="MemoryHeatmapR の画面"></a></td>
 <td width="68%"><strong><a href="https://github.com/mezon-web/MemoryHeatmapR-Releases#readme">MemoryHeatmapR</a></strong><br>
-どのアプリがメモリを使い、どれだけ増減したかを面積と色で示します。</td>
+アプリごとのメモリ使用量を面積で、直近の増減を色で表示します。</td>
 </tr>
 <tr>
 <td width="32%" align="center"><a href="https://github.com/mezon-web/MemCleanM-Releases#readme"><img src="images/MemCleanM.png" width="250" alt="MemCleanM の画面"></a></td>
 <td width="68%"><strong><a href="https://github.com/mezon-web/MemCleanM-Releases#readme">MemCleanM</a></strong> <code>プレビュー版</code><br>
-作業中のアプリを保護し、ほかのアプリのRAM常駐量を一時的に減らします。</td>
+しばらく使わないアプリを終了せずに、RAMの使用量を一時的に減らせます。作業中のアプリは対象から外します。</td>
 </tr>
 </table>
 
