@@ -1,6 +1,6 @@
 ![Mezon-R 総合カタログ | Games & Windows Apps](images/Mezon-R.jpg)
 
-個人で制作した **ゲーム6本** と **Windowsアプリ14本** を公開しています。作品名や画像から、使い方とダウンロード先を確認できます。
+個人で制作した **ゲーム6本** と **Windowsアプリ15本** を公開しています。作品名や画像から、使い方とダウンロード先を確認できます。
 
 **[👏 Web拍手を送る](https://script.google.com/macros/s/AKfycbwu87NOfI1D063CgzvcfWmPQ9T2pOKdOXh_JVX5nop_zGRQxTA-IVnkT5i3uCxl1rCQSg/exec)**
 
@@ -53,9 +53,14 @@
 
 <table>
 <tr>
-<td width="32%" align="center"><a href="https://github.com/mezon-web/HyperDiff-Releases#readme"><img src="images/HyperDiff.png" width="250" alt="HyperDiff の画面"></a></td>
-<td width="68%"><strong><a href="https://github.com/mezon-web/HyperDiff-Releases#readme">HyperDiff</a></strong><br>
-PDF・Word・Excelの新旧ファイルを並べて、変更箇所を確認できます。<br>別配布の <a href="https://github.com/mezon-web/HyperDiff-Releases/blob/main/PDF2EXCEL.md">Pdf2Excel</a> で、画像付きJSONをExcelに変換できます。</td>
+<td width="32%" align="center"><a href="https://github.com/mezon-web/HyperDiffR-Releases#readme"><img src="images/HyperDiffR.png" width="250" alt="HyperDiffR の画面"></a></td>
+<td width="68%"><strong><a href="https://github.com/mezon-web/HyperDiffR-Releases#readme">HyperDiffR</a></strong><br>
+新旧のPDF・Excel・Wordファイルを左右に並べて、本文や表の変更箇所を確認できます。スキャンしたPDFはWindowsのOCRで読み取れます。</td>
+</tr>
+<tr>
+<td width="32%" align="center"><a href="https://github.com/mezon-web/DoclingM-PDFDiff-Classic-Releases#readme"><img src="images/DoclingM-PDFDiff-Classic.png" width="250" alt="PDFDiff Classic の画面"></a></td>
+<td width="68%"><strong><a href="https://github.com/mezon-web/DoclingM-PDFDiff-Classic-Releases#readme">DoclingM + PDFDiff Classic</a></strong><br>
+DoclingMでPDFやOffice文書を変換し、PDFDiff Classicで画像付きJSONの差分を確認できます。表や本文をExcelに出力するPdf2Excelも付属します。</td>
 </tr>
 <tr>
 <td width="32%" align="center"><a href="https://github.com/mezon-web/LightViewR-Releases#readme"><img src="images/LightViewR.png" width="250" alt="LightViewR の画面"></a></td>
