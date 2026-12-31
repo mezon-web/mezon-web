@@ -58,19 +58,19 @@
 新旧のPDF・Excel・Wordファイルを左右に並べて、本文や表の変更箇所を確認できます。スキャンしたPDFはWindowsのOCRで読み取れます。</td>
 </tr>
 <tr>
-<td width="32%" align="center"><a href="https://github.com/mezon-web/DoclingM-PDFDiff-Classic-Releases#readme"><img src="images/DoclingM-PDFDiff-Classic.png" width="250" alt="PDFDiff Classic の画面"></a></td>
-<td width="68%"><strong><a href="https://github.com/mezon-web/DoclingM-PDFDiff-Classic-Releases#readme">DoclingM + PDFDiff Classic</a></strong><br>
-DoclingMで新旧のPDFを変換すると、PDFDiff Classicで本文・表・画像の変更箇所を原本上で確認できます。Office文書の変換や、Pdf2Excelによる本文・図表のExcel出力にも対応しています。</td>
-</tr>
-<tr>
 <td width="32%" align="center"><a href="https://github.com/mezon-web/LightViewR-Releases#readme"><img src="images/LightViewR.png" width="250" alt="LightViewR の画面"></a></td>
 <td width="68%"><strong><a href="https://github.com/mezon-web/LightViewR-Releases#readme">LightViewR</a></strong><br>
-PDF、Markdown、テキスト、CSVなどを開き、文書内を検索できます。</td>
+PDF、Markdown、テキスト、CSVなどを高速に開ける軽量ビューアーです。文書内を検索できます。</td>
 </tr>
 <tr>
 <td width="32%" align="center"><a href="https://github.com/mezon-web/PixViewerR-Releases#readme"><img src="images/PixViewerR.png" width="250" alt="PixViewerR の画面"></a></td>
 <td width="68%"><strong><a href="https://github.com/mezon-web/PixViewerR-Releases#readme">PixViewerR</a></strong><br>
 画像をサムネイルで探し、漫画の書庫を見開きで読めます。</td>
+</tr>
+<tr>
+<td width="32%" align="center"><a href="https://github.com/mezon-web/DoclingM-PDFDiff-Classic-Releases#readme"><img src="images/DoclingM-PDFDiff-Classic.png" width="250" alt="PDFDiff Classic の画面"></a></td>
+<td width="68%"><strong><a href="https://github.com/mezon-web/DoclingM-PDFDiff-Classic-Releases#readme">DoclingM + PDFDiff Classic</a></strong><br>
+DoclingMで新旧のPDFを変換すると、PDFDiff Classicで本文・表・画像の変更箇所を原本上で確認できます。Office文書の変換や、Pdf2Excelによる本文・図表のExcel出力にも対応しています。</td>
 </tr>
 </table>
 
@@ -80,14 +80,14 @@ PDF、Markdown、テキスト、CSVなどを開き、文書内を検索できま
 
 <table>
 <tr>
-<td width="32%" align="center"><a href="https://github.com/mezon-web/FileBrowserR-Releases#readme"><img src="images/FileBrowserR.png" width="250" alt="FileBrowserR の画面"></a></td>
-<td width="68%"><strong><a href="https://github.com/mezon-web/FileBrowserR-Releases#readme">FileBrowserR</a></strong> <code>プレビュー版</code><br>
-左右にフォルダーを並べてファイルを整理し、内容を比較できます。</td>
-</tr>
-<tr>
 <td width="32%" align="center"><a href="https://github.com/mezon-web/DiskUsageMapR-Releases#readme"><img src="images/DiskUsageMapR.png" width="250" alt="DiskUsageMapR の画面"></a></td>
 <td width="68%"><strong><a href="https://github.com/mezon-web/DiskUsageMapR-Releases#readme">DiskUsageMapR</a></strong><br>
 容量を多く使っているフォルダーを3種類のマップで探せます。</td>
+</tr>
+<tr>
+<td width="32%" align="center"><a href="https://github.com/mezon-web/FileBrowserR-Releases#readme"><img src="images/FileBrowserR.png" width="250" alt="FileBrowserR の画面"></a></td>
+<td width="68%"><strong><a href="https://github.com/mezon-web/FileBrowserR-Releases#readme">FileBrowserR</a></strong> <code>プレビュー版</code><br>
+左右にフォルダーを並べてファイルを整理し、内容を比較できます。</td>
 </tr>
 </table>
 
