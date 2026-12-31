@@ -60,7 +60,7 @@
 <tr>
 <td width="32%" align="center"><a href="https://github.com/mezon-web/DoclingM-PDFDiff-Classic-Releases#readme"><img src="images/DoclingM-PDFDiff-Classic.png" width="250" alt="PDFDiff Classic の画面"></a></td>
 <td width="68%"><strong><a href="https://github.com/mezon-web/DoclingM-PDFDiff-Classic-Releases#readme">DoclingM + PDFDiff Classic</a></strong><br>
-DoclingMでPDFやOffice文書を変換し、PDFDiff Classicで画像付きJSONの差分を確認できます。表や本文をExcelに出力するPdf2Excelも付属します。</td>
+DoclingMで新旧のPDFを変換すると、PDFDiff Classicで本文・表・画像の変更箇所を原本上で確認できます。Office文書の変換や、Pdf2Excelによる本文・図表のExcel出力にも対応しています。</td>
 </tr>
 <tr>
 <td width="32%" align="center"><a href="https://github.com/mezon-web/LightViewR-Releases#readme"><img src="images/LightViewR.png" width="250" alt="LightViewR の画面"></a></td>
