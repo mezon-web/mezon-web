@@ -55,7 +55,7 @@
 <tr>
 <td width="32%" align="center"><a href="https://github.com/mezon-web/HyperDiffR-Releases#readme"><img src="images/HyperDiffR.png" width="250" alt="HyperDiffR の画面"></a></td>
 <td width="68%"><strong><a href="https://github.com/mezon-web/HyperDiffR-Releases#readme">HyperDiffR</a></strong><br>
-新旧のPDF・Excel・Wordファイルを左右に並べて、本文や表の変更箇所を確認できます。スキャンしたPDFはWindowsのOCRで読み取れます。</td>
+新旧のPDF・Excel・Wordファイルを左右に並べて、本文や表の変更箇所を確認できます。スキャンしたPDFでも比較可能です。</td>
 </tr>
 <tr>
 <td width="32%" align="center"><a href="https://github.com/mezon-web/LightViewR-Releases#readme"><img src="images/LightViewR.png" width="250" alt="LightViewR の画面"></a></td>
