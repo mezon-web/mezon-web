@@ -119,6 +119,11 @@ CPU・GPUの負荷やメモリ使用量を、画面の隅に小さく表示し�
 
 <table>
 <tr>
+<td width="32%" align="center"><a href="https://github.com/mezon-web/ClipNoteR-Releases#readme"><img src="images/ClipNoteR.png" width="250" alt="ClipNoteR で時刻表の一部を予定表の上に貼り、乗りたい便を赤枠と矢印で示した例"></a></td>
+<td width="68%"><strong><a href="https://github.com/mezon-web/ClipNoteR-Releases#readme">ClipNoteR</a></strong><br>
+画面の一部を切り取って、ほかのウィンドウの手前に付箋として貼れます。画像にメモや矢印を書き込んだり、文字だけの付箋を作ったりできます。</td>
+</tr>
+<tr>
 <td width="32%" align="center"><a href="https://github.com/mezon-web/GlassBreakerR-Releases#readme"><img src="images/GlassBreakerR.gif" width="250" alt="GlassBreakerR で画面を割り、ヒビを残したままメモを入力してウィンドウを動かすデモ"></a></td>
 <td width="68%"><strong><a href="https://github.com/mezon-web/GlassBreakerR-Releases#readme">GlassBreakerR</a></strong><br>
 クリックで画面をバリバリに割れます。作業モードに切り替えれば、ヒビや穴を残したまま文字を入力したり、ウィンドウを動かしたりできます。</td>
@@ -142,11 +147,6 @@ CPU・GPUの負荷やメモリ使用量を、画面の隅に小さく表示し�
 <td width="32%" align="center"><a href="https://github.com/mezon-web/MousePulseR-Releases#readme"><img src="images/MousePulseR.png" width="250" alt="MousePulseR でタイマーの時間を選ぶ画面"></a></td>
 <td width="68%"><strong><a href="https://github.com/mezon-web/MousePulseR-Releases#readme">MousePulseR</a></strong><br>
 タイマーの実行中に60秒以上操作がないと、マウスポインターを1ピクセル動かして元に戻します。</td>
-</tr>
-<tr>
-<td width="32%" align="center"><a href="https://github.com/mezon-web/ClipNoteR-Releases#readme"><img src="images/ClipNoteR.png" width="250" alt="ClipNoteR で時刻表の一部を予定表の上に貼り、乗りたい便を赤枠と矢印で示した例"></a></td>
-<td width="68%"><strong><a href="https://github.com/mezon-web/ClipNoteR-Releases#readme">ClipNoteR</a></strong><br>
-画面の一部を切り取って、ほかのウィンドウの手前に付箋として貼れます。画像にメモや矢印を書き込んだり、文字だけの付箋を作ったりできます。</td>
 </tr>
 </table>
 
