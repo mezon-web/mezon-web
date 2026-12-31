@@ -136,7 +136,8 @@ CPU・GPUの負荷やメモリ使用量を、画面の隅に小さく表示し�
 <tr>
 <td width="32%" align="center"><a href="https://github.com/mezon-web/SoundMixerR-Releases#readme"><img src="images/SoundMixerR.png" width="250" alt="SoundMixerR の画面"></a></td>
 <td width="68%"><strong><a href="https://github.com/mezon-web/SoundMixerR-Releases#readme">SoundMixerR</a></strong><br>
-アプリごとの音量やミュートを調整し、音声の出力先と入力先を切り替えます。</td>
+アプリごとの音量やミュートを調整し、音声の出力先と入力先を切り替えます。<br>
+Windowsの音量ミキサーが使いにくくなったため自分用に作りました。</td>
 </tr>
 <tr>
 <td width="32%" align="center"><a href="https://github.com/mezon-web/ProxyIndicatorR-Releases#readme"><img src="images/ProxyIndicatorR.png" width="250" alt="Windowsの通知領域で緑のPXアイコンに「手動プロキシ ON」と表示される例（再現図）"></a></td>
