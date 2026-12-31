@@ -1,6 +1,7 @@
 ![Mezon-R 総合カタログ | Games & Windows Apps](images/Mezon-R.jpg)
 
-個人で制作した **ゲーム6本** と **Windowsアプリ15本** を公開しています。作品名や画像から、使い方とダウンロード先を確認できます。
+自分で遊びたいゲームや、あったら便利なWindowsアプリを作っています。<br>
+現在、ゲーム6本とWindowsアプリ15本を公開中です。
 
 **[👏 Web拍手を送る](https://script.google.com/macros/s/AKfycbwu87NOfI1D063CgzvcfWmPQ9T2pOKdOXh_JVX5nop_zGRQxTA-IVnkT5i3uCxl1rCQSg/exec)**
 
