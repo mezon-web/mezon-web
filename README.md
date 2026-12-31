@@ -65,7 +65,7 @@ PDF、Markdown、テキスト、CSVなどを高速に開ける軽量ビューア
 <tr>
 <td width="32%" align="center"><a href="https://github.com/mezon-web/PixViewerR-Releases#readme"><img src="images/PixViewerR.png" width="250" alt="PixViewerR の画面"></a></td>
 <td width="68%"><strong><a href="https://github.com/mezon-web/PixViewerR-Releases#readme">PixViewerR</a></strong><br>
-画像をサムネイルで探し、漫画の書庫を見開きで読めます。</td>
+画像をサムネイルで表示し、漫画の書庫を見開きで読めます。ファイルの検索や整理に便利なファイラー機能も一通り揃っています。アーカイブ内の画像は、形式に応じた専用処理で高速に読み込みます。</td>
 </tr>
 <tr>
 <td width="32%" align="center"><a href="https://github.com/mezon-web/DoclingM-PDFDiff-Classic-Releases#readme"><img src="images/DoclingM-PDFDiff-Classic.png" width="250" alt="PDFDiff Classic の画面"></a></td>
